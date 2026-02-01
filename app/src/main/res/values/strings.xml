@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">test_mqtt_luna</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_config">Configuration</string>
+    <string name="config_host">IP / Hostname</string>
+    <string name="config_port">Port</string>
+    <string name="config_client_id">Client ID</string>
+    <string name="config_username">Utilisateur</string>
+    <string name="config_password">Mot de passe</string>
+    <string name="config_base_topic">Topic base (ex: maison/luna/salon)</string>
+    <string name="config_tls">Activer TLS</string>
+    <string name="config_save">Sauvegarder</string>
+</resources>

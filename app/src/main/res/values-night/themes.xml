@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Test_mqtt_luna" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/ha_primary</item>
+        <item name="colorPrimaryVariant">@color/ha_primary_variant</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/ha_secondary</item>
+        <item name="colorSecondaryVariant">@color/ha_secondary</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSurface">@color/ha_surface</item>
+        <item name="colorOnSurface">@color/ha_on_surface</item>
+        <item name="colorBackground">@color/ha_background</item>
+        <item name="colorOnBackground">@color/ha_on_background</item>
+        <item name="android:windowBackground">@color/ha_background</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="materialCardViewStyle">@style/Widget.TestMqttLuna.Card</item>
+    </style>
+</resources>

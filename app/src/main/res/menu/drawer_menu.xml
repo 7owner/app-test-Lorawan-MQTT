@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_room_salon"
+            android:title="Salon" />
+        <item
+            android:id="@+id/drawer_room_chambre"
+            android:title="Chambre" />
+        <item
+            android:id="@+id/drawer_room_exterieur"
+            android:title="Extérieur" />
+    </group>
+</menu>

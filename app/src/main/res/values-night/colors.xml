@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ha_primary">#FF4FA3FF</color>
+    <color name="ha_primary_variant">#FF3277C9</color>
+    <color name="ha_secondary">#FF00C2A8</color>
+    <color name="ha_background">#FF0F1115</color>
+    <color name="ha_surface">#FF1B1F27</color>
+    <color name="ha_on_surface">#FFE5E7EB</color>
+    <color name="ha_on_background">#FFF9FAFB</color>
+    <color name="ha_badge_good">#FF66BB6A</color>
+    <color name="ha_badge_mid">#FFFFEE58</color>
+    <color name="ha_badge_bad">#FFEF5350</color>
+</resources>
