@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Certificats et cles : voir certificats.example/
+*.pem
+*.key
+*.crt

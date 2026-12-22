@@ -19,7 +19,7 @@ object MqttPreferences {
             port = prefs.getInt(KEY_PORT, 1883),
             clientId = prefs.getString(KEY_CLIENT_ID, "ANDROID_LUNA") ?: "ANDROID_LUNA",
             username = prefs.getString(KEY_USERNAME, "Digital") ?: "Digital",
-            password = prefs.getString(KEY_PASSWORD, "Fauche06!") ?: "Fauche06!",
+            password = prefs.getString(KEY_PASSWORD, "") ?: "",
             useTls = prefs.getBoolean(KEY_TLS, false),
             baseTopic = prefs.getString(KEY_BASE_TOPIC, "maison/luna/salon")
                 ?: "maison/luna/salon"

@@ -11,7 +11,7 @@
 #define MQTT_PORT       1883
 
 #define MQTT_USER       "Digital"
-#define MQTT_PASSWORD   "Fauche06!"
+#define MQTT_PASSWORD   "VOTRE_MOT_DE_PASSE"
 
 #define TOPIC_SENSORS   "maison/luna/salon/sensors"
 #define TOPIC_STATUS    "maison/luna/salon/status"
